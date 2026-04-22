@@ -41,7 +41,7 @@ This project analyzes web traffic data to detect suspicious activities and poten
 ## 📸 Visualizations
 
 ### 🔹 Normal vs Suspicious Traffic
-![Anomaly Detection](outputs/graphs/anomaly_detection.png)
+![Anomaly Detection](https://github.com/rushikeshmaishmale/Web-threat-analysis-ml/blob/main/anomaly_detection.png)
 
 ---
 
